@@ -3,5 +3,6 @@ def fib(n):
         return n
     return fib(n - 1) + fib(n - 2)
 
+print(fib(6))
 for i in range(7):
     print(fib(i), end=" ")
